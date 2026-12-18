@@ -1,0 +1,11 @@
+# 메디제이필라테스 사상점 (사상필라테스) — robots.txt
+# 공개 홈페이지: https://kikunid.github.io/
+
+User-agent: *
+Allow: /
+
+# 네이버 검색 로봇 (Yeti)
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://kikunid.github.io/sitemap.xml
